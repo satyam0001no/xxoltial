@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xoltial - Trigger Her Mind</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="favicon.ico">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <img src="logo.png" alt="Xoltial Logo" class="logo">
+            <h1>Xoltial</h1>
+            <nav>
+                <button id="login-btn">Login</button>
+                <button id="buy-btn">Buy Now</button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <img src="book-cover.jpg" alt="Book Cover" class="book-cover">
+            <h2>Trigger Her Mind: The Dark Side of Seduction</h2>
+            <p>Unlock the secrets of psychological seduction with this transformative book by Satyam. Dive into the art of emotional influence and connection.</p>
+            <button id="buy-hero-btn" class="cta-btn">Get Your Copy - $19.99</button>
+        </div>
+    </section>
+
+    <section class="ai-chat">
+        <div class="container">
+            <h2>Ask About the Book</h2>
+            <div id="chat-box">
+                <div id="chat-messages"></div>
+                <input type="text" id="chat-input" placeholder="Ask a question about the book...">
+                <button id="chat-send">Send</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="login-modal" id="login-modal">
+        <div class="modal-content">
+            <h2>Login to Xoltial</h2>
+            <button id="google-login-btn">Login with Google</button>
+            <div class="phone-login">
+                <input type="text" id="phone-input" placeholder="+1234567890">
+                <button id="phone-send-otp">Send OTP</button>
+                <input type="text" id="otp-input" placeholder="Enter OTP" style="display: none;">
+                <button id="phone-verify-otp" style="display: none;">Verify OTP</button>
+            </div>
+            <button id="close-modal">Close</button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Xoltial. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <script src="script.js"></script>
+</body>
+</html>

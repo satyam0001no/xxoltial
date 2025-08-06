@@ -1,0 +1,19 @@
+{
+    "name": "xoltial",
+    "version": "1.0.0",
+    "description": "Website for selling Trigger Her Mind digital book",
+    "main": "server/server.js",
+    "scripts": {
+        "start": "node server/server.js"
+    },
+    "dependencies": {
+        "express": "^4.18.2",
+        "twilio": "^4.11.0",
+        "jsonwebtoken": "^9.0.0",
+        "axios": "^1.4.0",
+        "express-session": "^1.17.3",
+        "dotenv": "^16.0.3"
+    },
+    "author": "Satyam",
+    "license": "ISC"
+}
